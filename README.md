@@ -28,7 +28,7 @@ Kamu bisa mengunduh file APK versi terbaru langsung melalui halaman [Releases](.
 Jika ada pertanyaan, saran fitur, atau menemukan *bug*, silakan hubungi:
 
 * **WhatsApp:** [Chat via WhatsApp](https://wa.me/6285843538881)
-* **Pembuat:** [mioku-dev](https://github.com/mioku-dev)
+* **Pembuat:** [mioku-dev](https://github.com/mioku-os)
 
 ---
 *Dibuat dengan ringan untuk pengalaman remote server yang lebih baik.*
